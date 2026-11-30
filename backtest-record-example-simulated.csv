@@ -1,0 +1,3 @@
+data_status,run_id,rule_version,software_plan,instrument,data_provider,timeframe,timezone,entry_at,exit_at,side,lots,account_currency,spread_pips,commission_round_trip,slippage_pips_round_trip,gross_pnl,costs_already_in_gross,net_pnl,setup,exit_reason,evidence_reference,notes
+simulated,EX-01,v1,fictional replay,EUR/USD,illustration,M5,UTC,2026-01-06T09:10:00Z,2026-01-06T09:30:00Z,long,0.10,USD,1.00,0.70,0.20,5.00,none,3.10,example entry,manual close,example-only,Pip value: USD 10 per full lot
+simulated,EX-01,v1,fictional replay,EUR/USD,illustration,M5,UTC,2026-01-06T10:10:00Z,2026-01-06T10:35:00Z,short,0.10,USD,1.00,0.70,0.20,-3.00,spread,-3.90,example entry,stop,example-only,Spread is already included; subtract commission and slippage only.
