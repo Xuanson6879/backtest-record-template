@@ -1,0 +1,1 @@
+data_status,run_id,rule_version,software_plan,instrument,data_provider,timeframe,timezone,entry_at,exit_at,side,lots,account_currency,spread_pips,commission_round_trip,slippage_pips_round_trip,gross_pnl,costs_already_in_gross,net_pnl,setup,exit_reason,evidence_reference,notes
